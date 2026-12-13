@@ -1,9 +1,13 @@
-  {
-    "id": 1,
-    "name": "Yoga",
-    "description": "Clase de yoga para mejorar flexibilidad y relajación",
-    "duration": 60,
-    "price": 5000,
-    "category": "Bienestar",
-    "available": true
-  }
+const services = [
+    {
+        "id": 1,
+        "name": "Spinning",
+        "description": "Clase aeróbica sobre bicicleta fija",
+        "duration": 45,
+        "price": 6000,
+        "category": "Cardio",
+        "available": true  
+    }
+]
+
+export default services

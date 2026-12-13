@@ -1,6 +1,6 @@
-import {config} from "dotenv"
+import { config as dotenvConfig } from "dotenv" 
 
-config()
+dotenvConfig()
 
 export const config = {
     port: process.env.PORT
